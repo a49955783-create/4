@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: "Tajawal", sans-serif;
+  background-color: #0d1117;
+  color: white;
+  text-align: center;
+}
+header {
+  background: #161b22;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo {
+  width: 40px;
+  height: 40px;
+}
+.search-box {
+  position: relative;
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+}
+.search-box input {
+  padding: 8px 35px 8px 10px;
+  border-radius: 20px;
+  border: none;
+  width: 50%;
+  max-width: 400px;
+}
+.search-box .search-icon {
+  position: absolute;
+  right: 25%;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.start-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.option-box {
+  background: #161b22;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.option-box:hover {
+  background: #1f6feb;
+  transform: scale(1.05);
+}
+.form-container {
+  background: #161b22;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+.hidden { display: none; }
+nav {
+  margin: 20px;
+}
+nav .filter {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.filter.all { background: #333; color: white; }
+.filter.silver { background: #c0c0c0; color: black; }
+.filter.gold { background: #ffd700; color: black; }
+.filter.platinum { background: #87ceeb; color: black; }
+.filter.expired { background: #b22222; color: white; }
+.filter:hover { filter: brightness(1.2); }
+.btn {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn.add { background: #28a745; color: white; }
+.btn.delete { background: #dc3545; color: white; }
+.btn:hover { filter: brightness(1.2); }
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.card {
+  background: #161b22;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.expired {
+  border: 2px solid red;
+  color: red;
+}

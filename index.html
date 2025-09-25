@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>مستشفى ريسبكت</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="start-container">
+    <div class="option-box" onclick="loginAdmin()">مشرفين الصحة والإدارة</div>
+    <div class="option-box" onclick="openViewer()">أفراد الصحة</div>
+  </div>
+
+  <script>
+    function loginAdmin() {
+      let pass = prompt("أدخل كلمة المرور:");
+      if (pass === "20025") {
+        window.location.href = "dashboard.html";
+      } else {
+        alert("كلمة المرور غير صحيحة");
+      }
+    }
+    function openViewer() {
+      window.location.href = "viewer.html";
+    }
+  </script>
+</body>
+</html>

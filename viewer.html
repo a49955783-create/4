@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>أفراد الصحة - مستشفى ريسبكت</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-title">
+      <img src="logo.png" alt="شعار" class="logo">
+      <h1>مستشفى ريسبكت</h1>
+    </div>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="ابحث بالاسم أو الرقم الوطني">
+      <span class="search-icon">🔍</span>
+    </div>
+  </header>
+
+  <nav>
+    <button class="filter all" onclick="filterCards('الكل')">الكل</button>
+    <button class="filter silver" onclick="filterCards('فضي')">فضي</button>
+    <button class="filter gold" onclick="filterCards('ذهبي')">ذهبي</button>
+    <button class="filter platinum" onclick="filterCards('بلاتيني')">بلاتيني</button>
+    <button class="filter expired" onclick="filterCards('منتهي')">منتهي</button>
+  </nav>
+
+  <main id="cardsContainer"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
